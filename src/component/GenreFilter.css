@@ -1,0 +1,19 @@
+.filters select {
+  flex: 1;
+
+  padding: 0.85rem 1rem;
+
+  border: 0.0625rem solid #dddddd;
+  border-radius: 0.75rem;
+
+  background-color: #f8f8f8;
+  color: #222222;
+
+  font-size: 1rem;
+}
+
+.filters select:focus {
+  outline: none;
+  border-color: #879cff;
+  background-color: #ffffff;
+}

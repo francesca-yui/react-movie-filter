@@ -1,0 +1,18 @@
+.filters input[type="text"] {
+  flex: 1;
+
+  padding: 0.85rem 1rem;
+
+  border: 0.0625rem solid #dddddd;
+  border-radius: 0.75rem;
+
+  background-color: #f8f8f8;
+
+  font-size: 1rem;
+}
+
+.filters input[type="text"]:focus {
+  outline: none;
+  border-color: #879cff;
+  background-color: #ffffff;
+}

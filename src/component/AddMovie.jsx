@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import './AddMovies.css';
+import  './AddMovie.css';
 import { IcofontUiAdd } from "./icon/IcofontUiAdd";
 
 export const AddMovie = props => {
